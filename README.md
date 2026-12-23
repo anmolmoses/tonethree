@@ -25,6 +25,10 @@ numbers, language, and tone. ToneThree calls the Codex CLI installed on your
 computer and reuses its ChatGPT subscription login. No API key is stored in the
 extension.
 
+The repository also includes a separate [Android Flutter app](flutter_app/README.md)
+with a draggable system-wide bubble. The mobile app uses a user-supplied OpenAI
+API key stored through Android Keystore.
+
 ## Why ToneThree
 
 Most rewriting tools sand away the writer's personality. ToneThree is built
@@ -150,6 +154,7 @@ tonethree/
 ├── assets/              Brand and README images
 ├── extension/           Manifest V3 browser extension
 │   └── icons/           Browser icon sizes
+├── flutter_app/         Separate Android floating-bubble app
 ├── native-host/         .NET native-messaging companion
 ├── scripts/             Windows install and uninstall scripts
 ├── LICENSE

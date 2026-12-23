@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+- Added a separate Android Flutter app with a draggable system overlay bubble
+- Added secure on-device API-key storage and OpenAI Responses API integration
+- Added Natural, Personal, and Viral result tabs with copy and share actions
+
 ## 1.1.0 - 2026-07-29
 
 - Replaced Bold with Natural
